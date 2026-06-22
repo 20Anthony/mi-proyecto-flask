@@ -19,8 +19,9 @@ jobs:
       - name: Publicar la imagen creada
         run: |
           cd "7 docker flask subdominios"
-          docker build -t ghcr.io/${{ github.repository }}/flask-app:1.0.0 .
-          docker push ghcr.io/${{ github.repository }}/flask-app:1.0.0
+          # Forzamos el nombre de tu usuario a minúsculas para cumplir con la regla de Docker
+          docker build -t ghcr.io/20anthony/mi-proyecto-flask/flask-app:1.0.0 .
+          docker push ghcr.io/20anthony/mi-proyecto-flask/flask-app:1.0.0
 
       - name: Mostrar las variables o secrets
         run: |
